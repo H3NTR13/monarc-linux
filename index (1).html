@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Monarc Linux</title>
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<style>
+
+:root {
+    --bg: #f3f3f3;
+    --surface: #ffffff;
+    --border: #d7d7d7;
+    --text: #111111;
+    --muted: #666666;
+    --terminal: #ededed;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+    font-family:
+        Inter,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+
+header {
+
+    height: 76px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 8%;
+
+    background: rgba(255,255,255,0.85);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+}
+
+
+
+.brand img {
+
+    width: 42px;
+
+    height: 42px;
+
+    object-fit: contain;
+
+}
+
+
+
+nav {
+
+    margin-left: auto;
+
+}
+
+
+
+nav a {
+
+    color: var(--text);
+
+    text-decoration: none;
+
+    margin-left: 25px;
+
+}
+
+
+
+nav a:hover {
+
+    opacity: .6;
+
+}
+
+
+
+
+
+.hero {
+
+    padding: 90px 8% 70px;
+
+}
+
+
+
+.hero h1 {
+
+    font-size: 56px;
+
+    margin: 0 0 15px;
+
+}
+
+
+
+.hero p {
+
+    max-width: 700px;
+
+    color: var(--muted);
+
+    font-size: 19px;
+
+    line-height: 1.6;
+
+}
+
+
+
+.button {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 13px 28px;
+
+    background: #111;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+}
+
+
+
+.button:hover {
+
+    opacity: .8;
+
+}
+
+
+
+
+
+section {
+
+    padding: 45px 8%;
+
+}
+
+
+
+h2 {
+
+    font-size: 32px;
+
+}
+
+
+
+
+
+.panel,
+.card {
+
+    background: var(--surface);
+
+    border:
+
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 28px;
+
+}
+
+
+
+.panel p,
+.card p {
+
+    color: var(--muted);
+
+    line-height: 1.6;
+
+}
+
+
+
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(260px,1fr));
+
+    gap: 20px;
+
+}
+
+
+
+
+.terminal {
+
+    background: var(--terminal);
+
+    border:
+
+        1px solid var(--border);
+
+    border-radius: 12px;
+
+    padding: 24px;
+
+    font-family: monospace;
+
+    line-height: 1.8;
+
+}
+
+
+
+
+
+.screenshots {
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+
+}
+
+
+
+.screenshot {
+
+    height:260px;
+
+    background:#e7e7e7;
+
+    border:
+
+        1px dashed #999;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#777;
+
+    text-align:center;
+
+}
+
+
+
+
+footer {
+
+    margin-top:40px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-top:
+
+        1px solid var(--border);
+
+    color:var(--muted);
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+<header>
+
+<div class="brand">
+
+<img src="assets/mark.png" alt="Monarc Logo">
+
+<span>Monarc Linux</span>
+
+</div>
+
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#features">Features</a>
+
+<a href="#screenshots">Screenshots</a>
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<section class="hero">
+
+
+<h1>
+Monarc Linux
+</h1>
+
+
+<p>
+An Arch Linux based project focused on a polished installation experience,
+consistent branding, and a carefully configured desktop environment.
+</p>
+
+
+<a class="button" href="https://example.com">
+Download Monarc
+</a>
+
+
+</section>
+
+
+
+
+
+
+<section id="about">
+
+<h2>
+About Monarc
+</h2>
+
+
+<div class="panel">
+
+<p>
+Monarc is a custom Linux distribution built on Arch Linux.
+The project focuses on improving the installation experience while keeping
+the flexibility and power of Arch.
+</p>
+
+
+<p>
+Through custom configuration, branding, and system defaults, Monarc aims to
+provide a more complete desktop experience after installation.
+</p>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section id="features">
+
+<h2>
+Features
+</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h3>
+Python Installer
+</h3>
+
+<p>
+A custom terminal installer designed around a cleaner and more guided setup.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Custom Desktop
+</h3>
+
+<p>
+Monarc includes customized desktop configuration, themes, and wallpapers.
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+Arch Based
+</h3>
+
+<p>
+Built using Arch Linux tools while adding a more guided experience.
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+System Branding
+</h3>
+
+<p>
+A consistent identity across installation, boot, and desktop environments.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+<h2>
+Installation Preview
+</h2>
+
+
+<div class="terminal">
+
+$ monarc-installer
+
+<br>
+
+> Preparing installation...
+
+<br>
+
+> Installing packages...
+
+<br>
+
+> Configuring system...
+
+<br>
+
+> Installation complete.
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="screenshots">
+
+<h2>
+Screenshots
+</h2>
+
+
+<div class="screenshots">
+
+
+<div class="screenshot">
+
+Desktop screenshot<br>
+coming soon
+
+</div>
+
+
+
+<div class="screenshot">
+
+Installer screenshot<br>
+coming soon
+
+</div>
+
+
+
+<div class="screenshot">
+
+More previews<br>
+coming soon
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+Monarc Linux
+
+<br>
+
+A custom Arch Linux project
+
+</footer>
+
+
+
+</body>
+
+</html>
